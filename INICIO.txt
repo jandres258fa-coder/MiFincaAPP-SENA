@@ -1,0 +1,22 @@
+MI FINCA APP - INICIO RAPIDO
+
+1. Descomprime el ZIP.
+2. Abre la carpeta MiFincaAPP_Completo en Visual Studio Code.
+3. Abre Terminal > Nueva terminal.
+4. Ejecuta: Copy-Item .env.example .env
+5. Ejecuta: composer install
+6. Ejecuta: php artisan key:generate
+7. Ejecuta: npm install
+8. Crea una base MySQL llamada mifincaapp.
+9. Configura DB_USERNAME y DB_PASSWORD en .env.
+10. Ejecuta: php artisan migrate
+11. Ejecuta: npm run dev
+12. En otra terminal ejecuta: php artisan serve
+13. Abre http://127.0.0.1:8000
+
+Para Git:
+git init
+git add .
+git commit -m "Entrega inicial MiFincaAPP"
+
+Lee README.md para instrucciones completas y límites de las nueve tareas.
