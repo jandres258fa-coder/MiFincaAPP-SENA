@@ -8,3 +8,7 @@
 .env.*
 !.env.example
 .DS_Store
+
+storage/framework/views/*.php
+storage/logs/*.log
+bootstrap/cache/*.php
